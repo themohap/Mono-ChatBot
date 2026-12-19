@@ -1,0 +1,112 @@
+{
+  "business_name": "صالون تجريبي",
+  "default_language": "ar",
+  "owner_language": "ar",
+  "owner_phone": "",
+  "working_hours": {
+    "open": "10:00",
+    "close": "20:00"
+  },
+  "slot_minutes": 60,
+  "days_off": [
+    "friday"
+  ],
+  "booking_days_ahead": 7,
+  "min_notice_minutes": 60,
+  "reminder_hour": 18,
+  "address": "عنوان تجريبي - استبدله بعنوان نشاطك",
+  "services": [
+    {
+      "id": "haircut",
+      "name_ar": "قص شعر",
+      "name_en": "Haircut",
+      "price": 150,
+      "duration_min": 60
+    },
+    {
+      "id": "color",
+      "name_ar": "صبغة شعر",
+      "name_en": "Hair coloring",
+      "price": 600,
+      "duration_min": 120
+    },
+    {
+      "id": "blowdry",
+      "name_ar": "سشوار",
+      "name_en": "Blow-dry",
+      "price": 120,
+      "duration_min": 60
+    },
+    {
+      "id": "manicure",
+      "name_ar": "مانيكير",
+      "name_en": "Manicure",
+      "price": 100,
+      "duration_min": 60
+    }
+  ],
+  "weekdays": {
+    "ar": [
+      "الاثنين",
+      "الثلاثاء",
+      "الأربعاء",
+      "الخميس",
+      "الجمعة",
+      "السبت",
+      "الأحد"
+    ],
+    "en": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ]
+  },
+  "texts": {
+    "ar": {
+      "am": "ص",
+      "pm": "م",
+      "menu": "أهلاً بيك في {business} 💇‍♀️\nأقدر أساعدك إزاي؟ ابعت رقم الاختيار:\n1. الخدمات والأسعار\n2. حجز موعد\n3. العنوان ومواعيد العمل\n4. التحدث مع موظف\n\n(For English, type: English)",
+      "services_header": "خدماتنا وأسعارها:",
+      "service_line": "{n}. {name} - {price} جنيه",
+      "choose_service": "تحب تحجز أنهي خدمة؟ ابعت الرقم:",
+      "choose_day": "تمام، اختار اليوم المناسب:",
+      "choose_time": "اختار الميعاد المناسب يوم {day}:",
+      "ask_name": "ممكن اسمك الكريم؟",
+      "confirm": "راجع تفاصيل الحجز:\nالخدمة: {service}\nالسعر: {price} جنيه\nاليوم: {day}\nالساعة: {time}\nالاسم: {name}\nرقم الموبايل: {phone}\n\n1. تأكيد الحجز\n2. إلغاء",
+      "booked": "تم تأكيد حجزك ✅\n{service} يوم {day} الساعة {time}.\nهنبعتلك تذكير قبل الميعاد بيوم. ولو احتجت أي حاجة اكتب: قائمة",
+      "cancelled": "تمام، اتلغى الحجز. لو عايز أي حاجة تانية اكتب: قائمة",
+      "slot_taken": "للأسف الميعاد ده اتحجز لتوه. اختار ميعاد تاني:",
+      "no_availability": "للأسف مفيش مواعيد فاضية في الأيام الجاية. اكتب قائمة وابعت 4 عشان تتكلم مع موظف.",
+      "location": "📍 العنوان: {address}\n🕙 مواعيد العمل: من {open} إلى {close}\n🚫 الإجازة الأسبوعية: {days_off}",
+      "handoff": "تمام، حوّلت المحادثة لصاحب المكان وهيرد عليك في أقرب وقت 🙏\n(للرجوع للقائمة اكتب: قائمة)",
+      "invalid": "معلش مفهمتش اختيارك. ابعت رقم من الاختيارات اللي فوق.",
+      "owner_new_booking": "🔔 حجز جديد\nالاسم: {name}\nالموبايل: {phone}\nالخدمة: {service}\nاليوم: {day}\nالساعة: {time}",
+      "owner_handoff": "🙋 عميل عايز يتكلم معاك\nالموبايل: {phone}"
+    },
+    "en": {
+      "am": "AM",
+      "pm": "PM",
+      "menu": "Welcome to {business} 💇‍♀️\nHow can I help? Reply with a number:\n1. Services and prices\n2. Book an appointment\n3. Location and hours\n4. Talk to a person\n\n(للعربية اكتب: عربي)",
+      "services_header": "Our services and prices:",
+      "service_line": "{n}. {name} - {price} EGP",
+      "choose_service": "Which service would you like to book? Reply with a number:",
+      "choose_day": "Great, pick a day:",
+      "choose_time": "Pick a time on {day}:",
+      "ask_name": "May I have your name?",
+      "confirm": "Please review your booking:\nService: {service}\nPrice: {price} EGP\nDay: {day}\nTime: {time}\nName: {name}\nPhone: {phone}\n\n1. Confirm booking\n2. Cancel",
+      "booked": "Your booking is confirmed ✅\n{service} on {day} at {time}.\nWe'll send you a reminder the day before. Type: menu anytime.",
+      "cancelled": "Okay, the booking was cancelled. Type: menu for anything else.",
+      "slot_taken": "Sorry, that time was just booked. Please pick another:",
+      "no_availability": "Sorry, there are no free slots in the coming days. Type menu, then 4 to talk to a person.",
+      "location": "📍 Address: {address}\n🕙 Hours: {open} to {close}\n🚫 Weekly day off: {days_off}",
+      "handoff": "Okay, I've passed this chat to the owner and they'll reply soon 🙏\n(Type: menu to go back)",
+      "invalid": "Sorry, I didn't get that. Please reply with a number from the options above.",
+      "owner_new_booking": "🔔 New booking\nName: {name}\nPhone: {phone}\nService: {service}\nDay: {day}\nTime: {time}",
+      "owner_handoff": "🙋 A customer wants to talk to you\nPhone: {phone}"
+    }
+  }
+}

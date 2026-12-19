@@ -1,0 +1,25 @@
+{
+  "graph_version": "v25.0",
+  "businesses": [
+    {
+      "id": "lamsa",
+      "whatsapp_phone_number_id": "PUT_WHATSAPP_PHONE_NUMBER_ID",
+      "whatsapp_token_env": "WA_TOKEN_LAMSA",
+      "instagram_account_id": "PUT_INSTAGRAM_ACCOUNT_ID_OR_DELETE_THIS_LINE",
+      "instagram_token_env": "IG_TOKEN_LAMSA",
+      "messenger_page_id": "PUT_MESSENGER_PAGE_ID_OR_DELETE_THIS_LINE",
+      "messenger_token_env": "MESSENGER_TOKEN_LAMSA",
+      "telegram_token_env": "TELEGRAM_TOKEN_LAMSA",
+      "telegram_webhook_secret_env": "TELEGRAM_WEBHOOK_SECRET_LAMSA",
+      "reminder_template": "appointment_reminder",
+      "reminder_template_lang": "ar",
+      "owner_alert_template": "owner_alert",
+      "owner_alert_template_lang": "ar",
+      "storage": {
+        "type": "sheets",
+        "sheet_id": "PUT_THIS_SALONS_GOOGLE_SHEET_ID",
+        "credentials_file": "service_account.json"
+      }
+    }
+  ]
+}

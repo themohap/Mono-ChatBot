@@ -5,6 +5,7 @@
 A multi-channel appointment booking bot for service businesses. It supports
 WhatsApp, Instagram, Facebook Messenger, and Telegram, stores appointments in
 Google Sheets, and supports business-wide and per-service message customization.
+See the [architecture diagram](./ARCHITECTURE.md) for the application flow.
 
 This project is licensed under the [Apache License 2.0](./LICENSE). It permits
 use, modification, and redistribution, including commercially, subject to the
@@ -141,6 +142,7 @@ environment settings.
 
 بوت حجز مواعيد متعدد القنوات لمراكز الخدمات. يدعم WhatsApp وInstagram وMessenger
 وTelegram، ويحفظ الحجوزات في Google Sheets، ويتيح تخصيص الرسائل للبيزنس ولكل خدمة.
+شاهد [المخطط المعماري](./ARCHITECTURE.md) لفهم مسار الرسائل والحجوزات.
 
 المشروع مرخص بموجب [Apache License 2.0](./LICENSE)، التي تسمح بالاستخدام والتعديل
 وإعادة التوزيع، بما فيها الاستخدام التجاري، مع الالتزام بشروط الرخصة. وتتضمن
